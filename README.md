@@ -29,3 +29,6 @@ MiniGPT de nível de caractere (PyTorch, CPU) treinado para gerar código Java/S
 - Poucos repositórios, com muitos arquivos parecidos entre si; o gargalo provável é a diversidade dos dados
 - Pouco SQL no dataset (cerca de 0,4%)
 - v2 e v3 diferem também no número de passos (6000 e 4000)
+
+## Modelo treinado
+Os pesos não ficam no Git. Baixe `minigpt_v3.pt` na aba Releases (v1.0) e coloque em `modelos/`.
