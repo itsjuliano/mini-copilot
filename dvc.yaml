@@ -1,0 +1,7 @@
+stages:
+  montar_dataset:
+    cmd: python scripts/montar_dataset.py
+    deps:
+    - scripts/montar_dataset.py
+    outs:
+    - dados/dataset.txt

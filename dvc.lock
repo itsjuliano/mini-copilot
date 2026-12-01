@@ -1,0 +1,14 @@
+schema: '2.0'
+stages:
+  montar_dataset:
+    cmd: python scripts/montar_dataset.py
+    deps:
+    - path: scripts/montar_dataset.py
+      hash: md5
+      md5: ee89ecec7c8efc2354f86c45f5a1ea47
+      size: 2890
+    outs:
+    - path: dados/dataset.txt
+      hash: md5
+      md5: 47b2fb5a3d01bc80e43df50fe9667447
+      size: 2749035

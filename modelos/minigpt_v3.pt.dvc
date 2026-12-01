@@ -1,0 +1,5 @@
+outs:
+- md5: 270f892a60361072428b487ff8c5c3b8
+  size: 7633535
+  hash: md5
+  path: minigpt_v3.pt
