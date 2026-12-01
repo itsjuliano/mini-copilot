@@ -1,0 +1,4 @@
+metrics.melhor_val_loss,params.batch_size,params.d,params.otimizador,params.validacao,params.passos,params.T,params.seed,params.h,params.lr_inicial,params.scheduler,params.L,tags.mlflow.runName
+1.3128,32,128,AdamW,repositorios separados (petclinic e windmill),4000,256,1337,4,0.001,cosseno,4,v3
+1.3087,32,128,AdamW,repositorios separados (petclinic e windmill),6000,128,1337,4,0.001,cosseno,4,v2
+0.4825,32,128,AdamW,10% final do texto (arquivos misturados),8000,128,1337,4,0.001,cosseno,4,v1

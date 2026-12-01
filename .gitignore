@@ -10,3 +10,7 @@ dados/dataset.txt
 
 # Pesos do modelo (podem ficar grandes)
 modelos/*.pt
+
+mlflow.db
+mlruns/
+mlartifacts/

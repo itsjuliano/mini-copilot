@@ -2,3 +2,4 @@
 numpy
 ipykernel
 jupyter
+mlflow==3.18.0
