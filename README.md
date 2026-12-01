@@ -32,3 +32,8 @@ MiniGPT de nível de caractere (PyTorch, CPU) treinado para gerar código Java/S
 
 ## Modelo treinado
 Os pesos não ficam no Git. Baixe `minigpt_v3.pt` na aba Releases (v1.0) e coloque em `modelos/`.
+
+## MLOps
+- **MLflow:** as execuções v1, v2 e v3 estão registradas (registro retroativo, a partir dos CSVs de `logs/`). Para ver: `python scripts/registrar_mlflow.py` e depois `mlflow ui --backend-store-uri sqlite:///mlflow.db`.
+- **DVC:** `dvc.yaml` descreve o estágio `montar_dataset`; dataset e checkpoints estão versionados. O armazenamento do DVC é uma pasta local (`C:\dvc-armazenamento`), então `dvc pull` só funciona na máquina original. Para reproduzir em outra máquina, clone as fontes em `fontes/` e rode `python scripts/montar_dataset.py`, e baixe os pesos na aba Releases.
+- **Fontes e dados:** veja `docs/fontes.csv` e `docs/DADOS.md`.
