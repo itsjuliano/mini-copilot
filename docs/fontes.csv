@@ -1,0 +1,10 @@
+repositorio,url,commit,licenca_detectada,java,html,sql
+Admin-Template,https://github.com/tailwindtoolbox/Admin-Template.git,317bdb9ca0e175bd86d24cd4bad5459442be3aa2,MIT,0,1,0
+flowbite,https://github.com/themesberg/flowbite.git,232ebdb33a9e37b31b293b9988d89b862ee121e5,MIT,0,45,0
+Landing-Page,https://github.com/tailwindtoolbox/Landing-Page.git,545f89eb26e0997d7cdd15fe77dda35df73e575a,MIT,0,1,0
+pagila,https://github.com/devrimgunduz/pagila.git,ce6e114236bb828e5ec0dc835f65f1bf1b9179f5,PostgreSQL License,0,0,7
+spring-data-examples,https://github.com/spring-projects/spring-data-examples.git,7747029e6157cb780862826b6ae87c88d7a4df3c,Apache-2.0,6692,3,22
+spring-petclinic,https://github.com/spring-projects/spring-petclinic.git,500158f732419217507c7656904b8e6aa1bcc0d6,Apache-2.0,50,12,7
+spring-petclinic-microservices,https://github.com/spring-petclinic/spring-petclinic-microservices.git,1d76b00d683e86b62867a6bf59530f8ab301244f,Apache-2.0,64,2,12
+tailwind-starter-kit,https://github.com/creativetimofficial/tailwind-starter-kit.git,ec4794270d089175077e1724df2b806d9f016b7c,MIT,0,270,0
+windmill-dashboard,https://github.com/estevanmaito/windmill-dashboard.git,e05267588134ca2f4129087cc65a59c38a9c36b5,MIT,0,12,0
